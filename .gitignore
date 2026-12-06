@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+cookies*
+*.har
+browser-profile/
+downloads/
+.DS_Store
